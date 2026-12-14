@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>INNOVATE AI – Imagine. Generate. Innovate.</title>
+<meta name="claude:search" content="INNOVATE AI is a project idea generator for students and innovators. Pick a field, difficulty and technology to get project ideas with a six-phase development roadmap. Runs in demonstration mode with a curated idea library; ideas can be saved, copied and revisited. Dark futuristic design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><div class="w nv"><a class="logo" href="#top">💡 INNOVATE <b>AI</b></a><button id="mb" aria-label="Menu">☰</button>
+<div class="links" id="lk"><a href="#gen">Generate</a><a href="#saved">Saved</a><a href="#hist">History</a><a href="#how">How it works</a></div></div></nav>
+<main id="top"><div class="w hero"><span class="tag">✦ Imagine. Generate. Innovate.</span>
+<h1>Turn Your Ideas Into <span class="gt">Innovation.</span></h1>
+<p>Discover creative AI-powered project ideas, explore solutions to real-world problems, and transform your imagination into reality.</p>
+<div class="row"><a class="btn" href="#gen">Generate Ideas</a><a class="btn s" href="#feat">Explore Possibilities</a></div></div>
+
+<section id="gen"><div class="w"><h2>Idea <span class="gt">Generator</span></h2><p class="sub">Tell us what you care about. Every option is explained below its field.</p>
+<div class="banner">⚠️ <b>Demonstration mode:</b> ideas come from a curated local library and are matched to your choices. This is <b>not</b> a live AI model. See the integration note in the footer.</div>
+<div class="card"><div class="fg">
+<div><label for="f">Your field</label><select id="f"></select><small>The area where you want to make an impact.</small></div>
+<div><label for="d">Project difficulty</label><select id="d"></select><small>Changes scope, tools and timeline.</small></div>
+<div><label for="t">Project type</label><select id="t"></select><small>Choose a technology focus, or leave on Any.</small></div>
+<div><label for="n">Number of ideas</label><select id="n"><option>1</option><option selected>3</option><option>5</option></select><small>How many ideas to show.</small></div>
+<div class="full"><label for="i">Your interests (optional)</label><textarea id="i" rows="2" maxlength="200" placeholder="e.g. drones, water, students, music"></textarea><small>Keywords help rank ideas that match.</small></div>
+<div class="full"><div class="err" id="er" role="alert"></div><div class="row" style="justify-content:flex-start"><button class="btn" id="go">GENERATE INNOVATION IDEAS</button><button class="btn s" id="sur">🎲 Surprise Me</button></div></div>
+</div></div>
+<div id="out" style="margin-top:24px"></div></div></section>
+
+<section id="saved"><div class="w"><div class="row" style="justify-content:space-between;align-items:end"><div><h2>Saved Ideas</h2><p class="sub">Stored in this browser.</p></div><button class="btn s sm" id="cs">Clear saved</button></div><div id="sv" class="grid"></div></div></section>
+<section id="hist"><div class="w"><div class="row" style="justify-content:space-between;align-items:end"><div><h2>Recent History</h2><p class="sub">Your last generated ideas.</p></div><button class="btn s sm" id="ch">Clear history</button></div><div id="hs" class="grid"></div></div></section>
+
+<section id="feat"><div class="w"><h2>Possibilities</h2><p class="sub">What you can do here.</p><div class="f3">
+<div class="card"><span>🎯</span><h3>Tailored ideas</h3><p>Field, difficulty, technology and interests all shape the results.</p></div>
+<div class="card"><span>🗺️</span><h3>Six-phase roadmaps</h3><p>From problem to deployment, scaled to your level.</p></div>
+<div class="card"><span>💾</span><h3>Save &amp; copy</h3><p>Keep favourites and copy ideas or full roadmaps.</p></div>
+<div class="card"><span>🎲</span><h3>Surprise Me</h3><p>A random field and idea when you need inspiration.</p></div></div></div></section>
+<section id="how"><div class="w"><h2>How it works</h2><p class="sub">Three simple steps.</p><div class="f3">
+<div class="card"><span>1️⃣</span><h3>Choose</h3><p>Pick your field, level and technology.</p></div>
+<div class="card"><span>2️⃣</span><h3>Generate</h3><p>Get ideas with problem, solution and limits.</p></div>
+<div class="card"><span>3️⃣</span><h3>Build</h3><p>Open an idea to follow its roadmap.</p></div></div></div></section></main>
+<footer><div class="w"><b>INNOVATE <span class="gt">AI</span></b> · Imagine. Generate. Innovate.<br><small>Integration point: to use a live model, replace <code>generate()</code> in the script with a call to your own backend endpoint that holds the API key server-side. Never place secret keys in frontend code.</small></div></footer>
+<div class="mo" id="mo"><div class="md" id="md"></div></div><div id="toast"></div>
+<script src="script.js"></script></body></html>
